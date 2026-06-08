@@ -1,0 +1,14 @@
+[
+    {
+        "id": "M01",
+        "name": "Shaun",
+        "type": "Normal",
+        "fee": 30
+    },
+    {
+        "id": "MO1",
+        "name": "shaun",
+        "type": "VIP",
+        "fee": 20
+    }
+]
